@@ -1,0 +1,33 @@
+#header {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(130, 6, 247);
+}
+
+#main {
+    display: flex;
+}
+
+#sidebar {
+    width: 200px;
+    height: 400px;
+    background-color: rgb(150, 46, 247);
+}
+
+#sidebar2 {
+    width: 200px;
+    height: 400px;
+    background-color: rgb(169, 85, 247);
+}
+
+#content {
+    width:  calc(100% - 400px);
+    height: 400px;
+    background-color: rgb(185, 119, 247);
+}
+
+#footer {
+    width: 100%;
+    height: 150px;
+    background-color: rgb(198, 150, 243);
+}
